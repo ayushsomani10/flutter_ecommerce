@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "title": "Product 1",
+    "price": 13.37,
+    "imageUrl": "https://picsum.photos/id/2/400/400",
+    "description": "Sample description for product #1. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Clothing",
+    "rating": 3.1
+  },
+  {
+    "id": 2,
+    "title": "Product 2",
+    "price": 68,
+    "imageUrl": "https://picsum.photos/id/3/400/400",
+    "description": "Sample description for product #2. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.1
+  },
+  {
+    "id": 3,
+    "title": "Product 3",
+    "price": 125.37,
+    "imageUrl": "https://picsum.photos/id/4/400/400",
+    "description": "Sample description for product #3. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.2
+  },
+  {
+    "id": 4,
+    "title": "Product 4",
+    "price": 63.57,
+    "imageUrl": "https://picsum.photos/id/5/400/400",
+    "description": "Sample description for product #4. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.2
+  },
+  {
+    "id": 5,
+    "title": "Product 5",
+    "price": 54.32,
+    "imageUrl": "https://picsum.photos/id/6/400/400",
+    "description": "Sample description for product #5. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.3
+  },
+  {
+    "id": 6,
+    "title": "Product 6",
+    "price": 101.61,
+    "imageUrl": "https://picsum.photos/id/7/400/400",
+    "description": "Sample description for product #6. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.3
+  },
+  {
+    "id": 7,
+    "title": "Product 7",
+    "price": 36.1,
+    "imageUrl": "https://picsum.photos/id/8/400/400",
+    "description": "Sample description for product #7. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.4
+  },
+  {
+    "id": 8,
+    "title": "Product 8",
+    "price": 126.18,
+    "imageUrl": "https://picsum.photos/id/9/400/400",
+    "description": "Sample description for product #8. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.4
+  },
+  {
+    "id": 9,
+    "title": "Product 9",
+    "price": 94.97,
+    "imageUrl": "https://picsum.photos/id/10/400/400",
+    "description": "Sample description for product #9. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.5
+  },
+  {
+    "id": 10,
+    "title": "Product 10",
+    "price": 180.96,
+    "imageUrl": "https://picsum.photos/id/11/400/400",
+    "description": "Sample description for product #10. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.5
+  },
+  {
+    "id": 11,
+    "title": "Product 11",
+    "price": 136.14,
+    "imageUrl": "https://picsum.photos/id/12/400/400",
+    "description": "Sample description for product #11. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.6
+  },
+  {
+    "id": 12,
+    "title": "Product 12",
+    "price": 103.22,
+    "imageUrl": "https://picsum.photos/id/13/400/400",
+    "description": "Sample description for product #12. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.6
+  },
+  {
+    "id": 13,
+    "title": "Product 13",
+    "price": 146.76,
+    "imageUrl": "https://picsum.photos/id/14/400/400",
+    "description": "Sample description for product #13. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.7
+  },
+  {
+    "id": 14,
+    "title": "Product 14",
+    "price": 158.84,
+    "imageUrl": "https://picsum.photos/id/15/400/400",
+    "description": "Sample description for product #14. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.7
+  },
+  {
+    "id": 15,
+    "title": "Product 15",
+    "price": 157.26,
+    "imageUrl": "https://picsum.photos/id/16/400/400",
+    "description": "Sample description for product #15. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.8
+  },
+  {
+    "id": 16,
+    "title": "Product 16",
+    "price": 27.86,
+    "imageUrl": "https://picsum.photos/id/17/400/400",
+    "description": "Sample description for product #16. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.8
+  },
+  {
+    "id": 17,
+    "title": "Product 17",
+    "price": 156.69,
+    "imageUrl": "https://picsum.photos/id/18/400/400",
+    "description": "Sample description for product #17. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.9
+  },
+  {
+    "id": 18,
+    "title": "Product 18",
+    "price": 105.34,
+    "imageUrl": "https://picsum.photos/id/19/400/400",
+    "description": "Sample description for product #18. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Electronics",
+    "rating": 3.9
+  },
+  {
+    "id": 19,
+    "title": "Product 19",
+    "price": 182.86,
+    "imageUrl": "https://picsum.photos/id/20/400/400",
+    "description": "Sample description for product #19. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 4
+  },
+  {
+    "id": 20,
+    "title": "Product 20",
+    "price": 138.82,
+    "imageUrl": "https://picsum.photos/id/21/400/400",
+    "description": "Sample description for product #20. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3
+  },
+  {
+    "id": 21,
+    "title": "Product 21",
+    "price": 34.3,
+    "imageUrl": "https://picsum.photos/id/22/400/400",
+    "description": "Sample description for product #21. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.1
+  },
+  {
+    "id": 22,
+    "title": "Product 22",
+    "price": 90.08,
+    "imageUrl": "https://picsum.photos/id/23/400/400",
+    "description": "Sample description for product #22. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.1
+  },
+  {
+    "id": 23,
+    "title": "Product 23",
+    "price": 124.94,
+    "imageUrl": "https://picsum.photos/id/24/400/400",
+    "description": "Sample description for product #23. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.2
+  },
+  {
+    "id": 24,
+    "title": "Product 24",
+    "price": 23.87,
+    "imageUrl": "https://picsum.photos/id/25/400/400",
+    "description": "Sample description for product #24. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.2
+  },
+  {
+    "id": 25,
+    "title": "Product 25",
+    "price": 196.47,
+    "imageUrl": "https://picsum.photos/id/26/400/400",
+    "description": "Sample description for product #25. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.3
+  },
+  {
+    "id": 26,
+    "title": "Product 26",
+    "price": 61.24,
+    "imageUrl": "https://picsum.photos/id/27/400/400",
+    "description": "Sample description for product #26. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Footwear",
+    "rating": 3.3
+  },
+  {
+    "id": 27,
+    "title": "Product 27",
+    "price": 120.43,
+    "imageUrl": "https://picsum.photos/id/28/400/400",
+    "description": "Sample description for product #27. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.4
+  },
+  {
+    "id": 28,
+    "title": "Product 28",
+    "price": 180.19,
+    "imageUrl": "https://picsum.photos/id/29/400/400",
+    "description": "Sample description for product #28. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.4
+  },
+  {
+    "id": 29,
+    "title": "Product 29",
+    "price": 127.1,
+    "imageUrl": "https://picsum.photos/id/30/400/400",
+    "description": "Sample description for product #29. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.5
+  },
+  {
+    "id": 30,
+    "title": "Product 30",
+    "price": 51.34,
+    "imageUrl": "https://picsum.photos/id/31/400/400",
+    "description": "Sample description for product #30. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.5
+  },
+  {
+    "id": 31,
+    "title": "Product 31",
+    "price": 18.02,
+    "imageUrl": "https://picsum.photos/id/32/400/400",
+    "description": "Sample description for product #31. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.6
+  },
+  {
+    "id": 32,
+    "title": "Product 32",
+    "price": 123.65,
+    "imageUrl": "https://picsum.photos/id/33/400/400",
+    "description": "Sample description for product #32. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Footwear",
+    "rating": 3.6
+  },
+  {
+    "id": 33,
+    "title": "Product 33",
+    "price": 40.78,
+    "imageUrl": "https://picsum.photos/id/34/400/400",
+    "description": "Sample description for product #33. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.7
+  },
+  {
+    "id": 34,
+    "title": "Product 34",
+    "price": 92.82,
+    "imageUrl": "https://picsum.photos/id/35/400/400",
+    "description": "Sample description for product #34. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.7
+  },
+  {
+    "id": 35,
+    "title": "Product 35",
+    "price": 188.78,
+    "imageUrl": "https://picsum.photos/id/36/400/400",
+    "description": "Sample description for product #35. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.8
+  },
+  {
+    "id": 36,
+    "title": "Product 36",
+    "price": 13.19,
+    "imageUrl": "https://picsum.photos/id/37/400/400",
+    "description": "Sample description for product #36. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.8
+  },
+  {
+    "id": 37,
+    "title": "Product 37",
+    "price": 81.22,
+    "imageUrl": "https://picsum.photos/id/38/400/400",
+    "description": "Sample description for product #37. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.9
+  },
+  {
+    "id": 38,
+    "title": "Product 38",
+    "price": 30.83,
+    "imageUrl": "https://picsum.photos/id/39/400/400",
+    "description": "Sample description for product #38. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.9
+  },
+  {
+    "id": 39,
+    "title": "Product 39",
+    "price": 138.6,
+    "imageUrl": "https://picsum.photos/id/40/400/400",
+    "description": "Sample description for product #39. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 4
+  },
+  {
+    "id": 40,
+    "title": "Product 40",
+    "price": 140.24,
+    "imageUrl": "https://picsum.photos/id/41/400/400",
+    "description": "Sample description for product #40. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3
+  },
+  {
+    "id": 41,
+    "title": "Product 41",
+    "price": 104.46,
+    "imageUrl": "https://picsum.photos/id/42/400/400",
+    "description": "Sample description for product #41. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.1
+  },
+  {
+    "id": 42,
+    "title": "Product 42",
+    "price": 42.81,
+    "imageUrl": "https://picsum.photos/id/43/400/400",
+    "description": "Sample description for product #42. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.1
+  },
+  {
+    "id": 43,
+    "title": "Product 43",
+    "price": 102.2,
+    "imageUrl": "https://picsum.photos/id/44/400/400",
+    "description": "Sample description for product #43. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.2
+  },
+  {
+    "id": 44,
+    "title": "Product 44",
+    "price": 131.78,
+    "imageUrl": "https://picsum.photos/id/45/400/400",
+    "description": "Sample description for product #44. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.2
+  },
+  {
+    "id": 45,
+    "title": "Product 45",
+    "price": 175.22,
+    "imageUrl": "https://picsum.photos/id/46/400/400",
+    "description": "Sample description for product #45. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.3
+  },
+  {
+    "id": 46,
+    "title": "Product 46",
+    "price": 12.82,
+    "imageUrl": "https://picsum.photos/id/47/400/400",
+    "description": "Sample description for product #46. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.3
+  },
+  {
+    "id": 47,
+    "title": "Product 47",
+    "price": 41.62,
+    "imageUrl": "https://picsum.photos/id/48/400/400",
+    "description": "Sample description for product #47. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.4
+  },
+  {
+    "id": 48,
+    "title": "Product 48",
+    "price": 12.19,
+    "imageUrl": "https://picsum.photos/id/49/400/400",
+    "description": "Sample description for product #48. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.4
+  },
+  {
+    "id": 49,
+    "title": "Product 49",
+    "price": 42.18,
+    "imageUrl": "https://picsum.photos/id/50/400/400",
+    "description": "Sample description for product #49. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Clothing",
+    "rating": 3.5
+  },
+  {
+    "id": 50,
+    "title": "Product 50",
+    "price": 15.31,
+    "imageUrl": "https://picsum.photos/id/51/400/400",
+    "description": "Sample description for product #50. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.5
+  },
+  {
+    "id": 51,
+    "title": "Product 51",
+    "price": 79.33,
+    "imageUrl": "https://picsum.photos/id/52/400/400",
+    "description": "Sample description for product #51. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.6
+  },
+  {
+    "id": 52,
+    "title": "Product 52",
+    "price": 76,
+    "imageUrl": "https://picsum.photos/id/53/400/400",
+    "description": "Sample description for product #52. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.6
+  },
+  {
+    "id": 53,
+    "title": "Product 53",
+    "price": 64.31,
+    "imageUrl": "https://picsum.photos/id/54/400/400",
+    "description": "Sample description for product #53. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.7
+  },
+  {
+    "id": 54,
+    "title": "Product 54",
+    "price": 149.6,
+    "imageUrl": "https://picsum.photos/id/55/400/400",
+    "description": "Sample description for product #54. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.7
+  },
+  {
+    "id": 55,
+    "title": "Product 55",
+    "price": 196.72,
+    "imageUrl": "https://picsum.photos/id/56/400/400",
+    "description": "Sample description for product #55. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.8
+  },
+  {
+    "id": 56,
+    "title": "Product 56",
+    "price": 123.1,
+    "imageUrl": "https://picsum.photos/id/57/400/400",
+    "description": "Sample description for product #56. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.8
+  },
+  {
+    "id": 57,
+    "title": "Product 57",
+    "price": 114.44,
+    "imageUrl": "https://picsum.photos/id/58/400/400",
+    "description": "Sample description for product #57. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.9
+  },
+  {
+    "id": 58,
+    "title": "Product 58",
+    "price": 125.63,
+    "imageUrl": "https://picsum.photos/id/59/400/400",
+    "description": "Sample description for product #58. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.9
+  },
+  {
+    "id": 59,
+    "title": "Product 59",
+    "price": 87.59,
+    "imageUrl": "https://picsum.photos/id/60/400/400",
+    "description": "Sample description for product #59. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Books",
+    "rating": 4
+  },
+  {
+    "id": 60,
+    "title": "Product 60",
+    "price": 51.29,
+    "imageUrl": "https://picsum.photos/id/61/400/400",
+    "description": "Sample description for product #60. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3
+  },
+  {
+    "id": 61,
+    "title": "Product 61",
+    "price": 86.73,
+    "imageUrl": "https://picsum.photos/id/62/400/400",
+    "description": "Sample description for product #61. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.1
+  },
+  {
+    "id": 62,
+    "title": "Product 62",
+    "price": 149.32,
+    "imageUrl": "https://picsum.photos/id/63/400/400",
+    "description": "Sample description for product #62. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.1
+  },
+  {
+    "id": 63,
+    "title": "Product 63",
+    "price": 143.81,
+    "imageUrl": "https://picsum.photos/id/64/400/400",
+    "description": "Sample description for product #63. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.2
+  },
+  {
+    "id": 64,
+    "title": "Product 64",
+    "price": 30.19,
+    "imageUrl": "https://picsum.photos/id/65/400/400",
+    "description": "Sample description for product #64. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.2
+  },
+  {
+    "id": 65,
+    "title": "Product 65",
+    "price": 135.33,
+    "imageUrl": "https://picsum.photos/id/66/400/400",
+    "description": "Sample description for product #65. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Books",
+    "rating": 3.3
+  },
+  {
+    "id": 66,
+    "title": "Product 66",
+    "price": 38.77,
+    "imageUrl": "https://picsum.photos/id/67/400/400",
+    "description": "Sample description for product #66. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Electronics",
+    "rating": 3.3
+  },
+  {
+    "id": 67,
+    "title": "Product 67",
+    "price": 77.55,
+    "imageUrl": "https://picsum.photos/id/68/400/400",
+    "description": "Sample description for product #67. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.4
+  },
+  {
+    "id": 68,
+    "title": "Product 68",
+    "price": 144.1,
+    "imageUrl": "https://picsum.photos/id/69/400/400",
+    "description": "Sample description for product #68. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.4
+  },
+  {
+    "id": 69,
+    "title": "Product 69",
+    "price": 188.98,
+    "imageUrl": "https://picsum.photos/id/70/400/400",
+    "description": "Sample description for product #69. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.5
+  },
+  {
+    "id": 70,
+    "title": "Product 70",
+    "price": 194.93,
+    "imageUrl": "https://picsum.photos/id/71/400/400",
+    "description": "Sample description for product #70. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.5
+  },
+  {
+    "id": 71,
+    "title": "Product 71",
+    "price": 196.35,
+    "imageUrl": "https://picsum.photos/id/72/400/400",
+    "description": "Sample description for product #71. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Books",
+    "rating": 3.6
+  },
+  {
+    "id": 72,
+    "title": "Product 72",
+    "price": 80.68,
+    "imageUrl": "https://picsum.photos/id/73/400/400",
+    "description": "Sample description for product #72. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.6
+  },
+  {
+    "id": 73,
+    "title": "Product 73",
+    "price": 128.84,
+    "imageUrl": "https://picsum.photos/id/74/400/400",
+    "description": "Sample description for product #73. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Clothing",
+    "rating": 3.7
+  },
+  {
+    "id": 74,
+    "title": "Product 74",
+    "price": 90.27,
+    "imageUrl": "https://picsum.photos/id/75/400/400",
+    "description": "Sample description for product #74. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.7
+  },
+  {
+    "id": 75,
+    "title": "Product 75",
+    "price": 134.21,
+    "imageUrl": "https://picsum.photos/id/76/400/400",
+    "description": "Sample description for product #75. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.8
+  },
+  {
+    "id": 76,
+    "title": "Product 76",
+    "price": 53.2,
+    "imageUrl": "https://picsum.photos/id/77/400/400",
+    "description": "Sample description for product #76. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.8
+  },
+  {
+    "id": 77,
+    "title": "Product 77",
+    "price": 170.04,
+    "imageUrl": "https://picsum.photos/id/78/400/400",
+    "description": "Sample description for product #77. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Books",
+    "rating": 3.9
+  },
+  {
+    "id": 78,
+    "title": "Product 78",
+    "price": 9.86,
+    "imageUrl": "https://picsum.photos/id/79/400/400",
+    "description": "Sample description for product #78. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.9
+  },
+  {
+    "id": 79,
+    "title": "Product 79",
+    "price": 102.81,
+    "imageUrl": "https://picsum.photos/id/80/400/400",
+    "description": "Sample description for product #79. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Clothing",
+    "rating": 4
+  },
+  {
+    "id": 80,
+    "title": "Product 80",
+    "price": 139.93,
+    "imageUrl": "https://picsum.photos/id/81/400/400",
+    "description": "Sample description for product #80. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3
+  },
+  {
+    "id": 81,
+    "title": "Product 81",
+    "price": 73.63,
+    "imageUrl": "https://picsum.photos/id/82/400/400",
+    "description": "Sample description for product #81. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.1
+  },
+  {
+    "id": 82,
+    "title": "Product 82",
+    "price": 16.04,
+    "imageUrl": "https://picsum.photos/id/83/400/400",
+    "description": "Sample description for product #82. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.1
+  },
+  {
+    "id": 83,
+    "title": "Product 83",
+    "price": 198,
+    "imageUrl": "https://picsum.photos/id/84/400/400",
+    "description": "Sample description for product #83. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Books",
+    "rating": 3.2
+  },
+  {
+    "id": 84,
+    "title": "Product 84",
+    "price": 89.65,
+    "imageUrl": "https://picsum.photos/id/85/400/400",
+    "description": "Sample description for product #84. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.2
+  },
+  {
+    "id": 85,
+    "title": "Product 85",
+    "price": 53.35,
+    "imageUrl": "https://picsum.photos/id/86/400/400",
+    "description": "Sample description for product #85. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.3
+  },
+  {
+    "id": 86,
+    "title": "Product 86",
+    "price": 105.49,
+    "imageUrl": "https://picsum.photos/id/87/400/400",
+    "description": "Sample description for product #86. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.3
+  },
+  {
+    "id": 87,
+    "title": "Product 87",
+    "price": 92.05,
+    "imageUrl": "https://picsum.photos/id/88/400/400",
+    "description": "Sample description for product #87. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.4
+  },
+  {
+    "id": 88,
+    "title": "Product 88",
+    "price": 11.4,
+    "imageUrl": "https://picsum.photos/id/89/400/400",
+    "description": "Sample description for product #88. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.4
+  },
+  {
+    "id": 89,
+    "title": "Product 89",
+    "price": 24.77,
+    "imageUrl": "https://picsum.photos/id/90/400/400",
+    "description": "Sample description for product #89. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.5
+  },
+  {
+    "id": 90,
+    "title": "Product 90",
+    "price": 102.77,
+    "imageUrl": "https://picsum.photos/id/91/400/400",
+    "description": "Sample description for product #90. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.5
+  },
+  {
+    "id": 91,
+    "title": "Product 91",
+    "price": 6.04,
+    "imageUrl": "https://picsum.photos/id/92/400/400",
+    "description": "Sample description for product #91. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Clothing",
+    "rating": 3.6
+  },
+  {
+    "id": 92,
+    "title": "Product 92",
+    "price": 41.68,
+    "imageUrl": "https://picsum.photos/id/93/400/400",
+    "description": "Sample description for product #92. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.6
+  },
+  {
+    "id": 93,
+    "title": "Product 93",
+    "price": 38.36,
+    "imageUrl": "https://picsum.photos/id/94/400/400",
+    "description": "Sample description for product #93. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.7
+  },
+  {
+    "id": 94,
+    "title": "Product 94",
+    "price": 41.11,
+    "imageUrl": "https://picsum.photos/id/95/400/400",
+    "description": "Sample description for product #94. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.7
+  },
+  {
+    "id": 95,
+    "title": "Product 95",
+    "price": 67.82,
+    "imageUrl": "https://picsum.photos/id/96/400/400",
+    "description": "Sample description for product #95. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.8
+  },
+  {
+    "id": 96,
+    "title": "Product 96",
+    "price": 41.9,
+    "imageUrl": "https://picsum.photos/id/97/400/400",
+    "description": "Sample description for product #96. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.8
+  },
+  {
+    "id": 97,
+    "title": "Product 97",
+    "price": 169.57,
+    "imageUrl": "https://picsum.photos/id/98/400/400",
+    "description": "Sample description for product #97. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.9
+  },
+  {
+    "id": 98,
+    "title": "Product 98",
+    "price": 77.02,
+    "imageUrl": "https://picsum.photos/id/99/400/400",
+    "description": "Sample description for product #98. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.9
+  },
+  {
+    "id": 99,
+    "title": "Product 99",
+    "price": 26.57,
+    "imageUrl": "https://picsum.photos/id/100/400/400",
+    "description": "Sample description for product #99. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 4
+  },
+  {
+    "id": 100,
+    "title": "Product 100",
+    "price": 147.95,
+    "imageUrl": "https://picsum.photos/id/1/400/400",
+    "description": "Sample description for product #100. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3
+  },
+  {
+    "id": 101,
+    "title": "Product 101",
+    "price": 33.04,
+    "imageUrl": "https://picsum.photos/id/2/400/400",
+    "description": "Sample description for product #101. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.1
+  },
+  {
+    "id": 102,
+    "title": "Product 102",
+    "price": 114.88,
+    "imageUrl": "https://picsum.photos/id/3/400/400",
+    "description": "Sample description for product #102. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.1
+  },
+  {
+    "id": 103,
+    "title": "Product 103",
+    "price": 86.81,
+    "imageUrl": "https://picsum.photos/id/4/400/400",
+    "description": "Sample description for product #103. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.2
+  },
+  {
+    "id": 104,
+    "title": "Product 104",
+    "price": 114.45,
+    "imageUrl": "https://picsum.photos/id/5/400/400",
+    "description": "Sample description for product #104. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.2
+  },
+  {
+    "id": 105,
+    "title": "Product 105",
+    "price": 44.21,
+    "imageUrl": "https://picsum.photos/id/6/400/400",
+    "description": "Sample description for product #105. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.3
+  },
+  {
+    "id": 106,
+    "title": "Product 106",
+    "price": 119.37,
+    "imageUrl": "https://picsum.photos/id/7/400/400",
+    "description": "Sample description for product #106. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.3
+  },
+  {
+    "id": 107,
+    "title": "Product 107",
+    "price": 122.09,
+    "imageUrl": "https://picsum.photos/id/8/400/400",
+    "description": "Sample description for product #107. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.4
+  },
+  {
+    "id": 108,
+    "title": "Product 108",
+    "price": 132.62,
+    "imageUrl": "https://picsum.photos/id/9/400/400",
+    "description": "Sample description for product #108. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Electronics",
+    "rating": 3.4
+  },
+  {
+    "id": 109,
+    "title": "Product 109",
+    "price": 109.16,
+    "imageUrl": "https://picsum.photos/id/10/400/400",
+    "description": "Sample description for product #109. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.5
+  },
+  {
+    "id": 110,
+    "title": "Product 110",
+    "price": 57.31,
+    "imageUrl": "https://picsum.photos/id/11/400/400",
+    "description": "Sample description for product #110. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.5
+  },
+  {
+    "id": 111,
+    "title": "Product 111",
+    "price": 113.88,
+    "imageUrl": "https://picsum.photos/id/12/400/400",
+    "description": "Sample description for product #111. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Home",
+    "rating": 3.6
+  },
+  {
+    "id": 112,
+    "title": "Product 112",
+    "price": 111.4,
+    "imageUrl": "https://picsum.photos/id/13/400/400",
+    "description": "Sample description for product #112. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Sports",
+    "rating": 3.6
+  },
+  {
+    "id": 113,
+    "title": "Product 113",
+    "price": 44.23,
+    "imageUrl": "https://picsum.photos/id/14/400/400",
+    "description": "Sample description for product #113. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 3.7
+  },
+  {
+    "id": 114,
+    "title": "Product 114",
+    "price": 144.06,
+    "imageUrl": "https://picsum.photos/id/15/400/400",
+    "description": "Sample description for product #114. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3.7
+  },
+  {
+    "id": 115,
+    "title": "Product 115",
+    "price": 50.28,
+    "imageUrl": "https://picsum.photos/id/16/400/400",
+    "description": "Sample description for product #115. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Clothing",
+    "rating": 3.8
+  },
+  {
+    "id": 116,
+    "title": "Product 116",
+    "price": 99.8,
+    "imageUrl": "https://picsum.photos/id/17/400/400",
+    "description": "Sample description for product #116. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Footwear",
+    "rating": 3.8
+  },
+  {
+    "id": 117,
+    "title": "Product 117",
+    "price": 121.98,
+    "imageUrl": "https://picsum.photos/id/18/400/400",
+    "description": "Sample description for product #117. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Home",
+    "rating": 3.9
+  },
+  {
+    "id": 118,
+    "title": "Product 118",
+    "price": 145.5,
+    "imageUrl": "https://picsum.photos/id/19/400/400",
+    "description": "Sample description for product #118. High quality, great value, and loved by customers.",
+    "inStock": false,
+    "category": "Sports",
+    "rating": 3.9
+  },
+  {
+    "id": 119,
+    "title": "Product 119",
+    "price": 186.54,
+    "imageUrl": "https://picsum.photos/id/20/400/400",
+    "description": "Sample description for product #119. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Books",
+    "rating": 4
+  },
+  {
+    "id": 120,
+    "title": "Product 120",
+    "price": 45.64,
+    "imageUrl": "https://picsum.photos/id/21/400/400",
+    "description": "Sample description for product #120. High quality, great value, and loved by customers.",
+    "inStock": true,
+    "category": "Electronics",
+    "rating": 3
+  }
+]
